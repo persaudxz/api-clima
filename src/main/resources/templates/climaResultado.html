@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center; font-family: Arial; margin-top:50px;">
+
+<h1>Resultado do Clima</h1>
+
+<p>Temperatura: <span th:text="${clima.temperatura}"></span> °C</p>
+<p>Vento: <span th:text="${clima.vento}"></span> km/h</p>
+<p>Condição: <span th:text="${descricao}"></span></p>
+
+<br><br>
+<a href="/clima">Voltar</a>
+
+</body>
+</html>
